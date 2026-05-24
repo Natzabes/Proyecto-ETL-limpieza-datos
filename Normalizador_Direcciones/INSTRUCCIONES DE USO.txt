@@ -1,0 +1,34 @@
+INSTRUCCIONES DE USO
+
+1. Abrir la consola de comandos (CMD).
+
+2. Tener Python instalado en el equipo.
+
+3. Instalar las librerías necesarias (solo una vez):
+
+   pip install pandas
+
+4. Navegar hasta la carpeta del proyecto:
+
+   cd ruta\de\la\carpeta\Normalizador_Direcciones
+
+   Ejemplo:
+   cd C:\Users\Usuario\Desktop\Normalizador_Direcciones
+
+5. Ejecutar el programa:
+
+   python main.py
+
+6. Seleccionar el archivo .txt cuando se abra la ventana.
+
+7. El programa procesará automáticamente el archivo.
+
+8. Los resultados generados estarán en:
+
+   • Carpeta "outputs"
+     - lugares.csv
+     - georeferencias.csv
+     - direcciones.csv
+
+   • Carpeta "logs"
+     - log.txt
